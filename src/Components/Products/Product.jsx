@@ -1,0 +1,28 @@
+import { Link } from "react-router-dom";
+
+const Product =(props)=> {
+    const{id , title , price ,images , category} = props.data;
+    return (
+  <div class="col-sm-3">
+    <div class="card">
+        <img src={images} class="card-img-top" alt={title} />
+      <div class="card-body">
+        <h5 class="custom-title"> {title} </h5>
+        <p class="card-text">
+            <span class="badge badge-secondary"> {category?.name} </span>
+
+        </p>
+        <h2>
+            <span> &#8377;</span>
+            {price}
+        </h2>
+    
+        <Link to={`/products/${id}`} class="btn btn-primary">Show details</Link>
+      </div>
+    </div>
+  </div>
+
+
+    )
+}
+export default Product;
