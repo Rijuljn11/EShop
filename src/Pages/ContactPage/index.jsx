@@ -26,8 +26,8 @@ const ContactPage=() =>{
         
        
         <ul>
-            <li> Help center : 8979475947</li>
-            <li> Email : smth@gmail.com</li>
+            <li> Help center : 7890123456</li>
+            <li> Email : r@gmail.com</li>
             
         </ul>
         </div>
